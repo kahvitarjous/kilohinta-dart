@@ -1,0 +1,11 @@
+name: kilohinta
+description: Price-per-kilo (kilohinta) calculator library: compare grocery offers of different pack sizes by EUR/kg. Built by Kahvi Tarjous, the Finnish coffee-deals comparison site.
+version: 1.0.0
+homepage: https://kahvitarjous.com/kahvin-kilohinta/
+repository: https://github.com/kahvitarjous/kilohinta-dart
+environment:
+  sdk: ^3.0.0
+topics:
+  - calculator
+  - grocery
+  - coffee
